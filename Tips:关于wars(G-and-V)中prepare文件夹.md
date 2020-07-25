@@ -1,0 +1,1 @@
+`wars(G and V)` 版本,zip压缩文件解压后文件夹内会有一个prepare文件夹,内有wars运行时所需要的可执行文件(.exe),请不要删除prepare文件夹
